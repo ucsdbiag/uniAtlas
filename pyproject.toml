@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uniatlas"
+dynamic = ["version"]
+description = "Training-free universal multimodal atlas building with a pretrained registration model"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Başar Demir", email = "bdemir@ucsd.edu" }]
+requires-python = ">=3.10"
+# Install PyTorch for your CUDA version first: https://pytorch.org/get-started/locally/
+dependencies = [
+    "torch>=2.0",
+    "unigradicon==1.0.6",
+    "itk>=5.3,<6",
+    "numpy",
+    "tqdm",
+]
+keywords = ["medical imaging", "atlas building", "image registration", "multimodal", "MRI", "CT"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/ucsdbiag/uniAtlas"
+
+[project.scripts]
+uniatlas-prepare = "uniatlas.cli:prepare_main"
+uniatlas-build = "uniatlas.cli:build_main"
+
+[tool.setuptools]
+packages = ["uniatlas"]
+
+[tool.setuptools.dynamic]
+version = { attr = "uniatlas.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

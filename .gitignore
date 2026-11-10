@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Data and results
+dataset/
+prepared/
+atlases/
+network_weights/
+*.nii
+*.nii.gz
+*.nrrd
+*.trch
+*.pt
+
