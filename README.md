@@ -1,5 +1,7 @@
 # uniAtlas: Training-Free Universal Multimodal Atlas Building
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.01417-b31b1b.svg)](https://arxiv.org/abs/2612.01417)
+
 uniAtlas builds monomodal and multimodal medical image atlases with the pretrained registration model [MultiGradICON](https://github.com/uncbiag/uniGradICON), without any training or hyperparameter tuning. The multimodal atlases can help create a common coordinate system for your medical imaging pipelines with multiple modalities.
 
 <p align="center"><img src="assets/teaser.png" width="600" alt="uniAtlas builds atlases of brain, lung, abdominal organs and knee from CT and MRI"></p>
@@ -186,25 +188,14 @@ These are the options of `uniatlas-build`. Without any, it builds the default un
 
 ## Citation
 
-If you use uniAtlas, please cite it together with uniGradICON and MultiGradICON.
+If you use uniAtlas, please cite it together with MultiGradICON and uniGradICON.
 
 ```bibtex
-@misc{demir2026uniatlas,
-  title  = {uniAtlas: Training-Free Universal Multimodal Atlas Building},
-  author = {Demir, Ba{\c{s}}ar and Kwan, Wei Teng and Chattopadhyay, Soumitri and
-            Greer, Thomas Hastings and Jin, Yinzhu and Tian, Lin and Niethammer, Marc},
-  year   = {2026}
-}
-
-@inproceedings{tian2024unigradicon,
-  title     = {{uniGradICON}: A foundation model for medical image registration},
-  author    = {Tian, Lin and Greer, Hastings and Kwitt, Roland and Vialard, Fran{\c{c}}ois-Xavier and
-               San Jos{\'e} Est{\'e}par, Ra{\'u}l and Bouix, Sylvain and Rushmore, Richard and
-               Niethammer, Marc},
-  booktitle = {International Conference on Medical Image Computing and Computer-Assisted Intervention},
-  pages     = {749--760},
-  year      = {2024},
-  organization = {Springer}
+@article{demir2026uniatlas,
+  title={uniAtlas: Training-Free Universal Multimodal Atlas Building},
+  author={Demir, Basar and Kwan, Wei Teng and Chattopadhyay, Soumitri and Greer, Thomas Hastings and Jin, Yinzhu and Tian, Lin and Niethammer, Marc},
+  journal={arXiv preprint arXiv:2612.01417},
+  year={2026}
 }
 
 @inproceedings{demir2024multigradicon,
@@ -214,6 +205,17 @@ If you use uniAtlas, please cite it together with uniGradICON and MultiGradICON.
                Bouix, Sylvain and Rushmore, Richard and Ebrahim, Ebrahim and Niethammer, Marc},
   booktitle = {International Workshop on Biomedical Image Registration},
   pages     = {3--18},
+  year      = {2024},
+  organization = {Springer}
+}
+
+@inproceedings{tian2024unigradicon,
+  title     = {{uniGradICON}: A foundation model for medical image registration},
+  author    = {Tian, Lin and Greer, Hastings and Kwitt, Roland and Vialard, Fran{\c{c}}ois-Xavier and
+               San Jos{\'e} Est{\'e}par, Ra{\'u}l and Bouix, Sylvain and Rushmore, Richard and
+               Niethammer, Marc},
+  booktitle = {International Conference on Medical Image Computing and Computer-Assisted Intervention},
+  pages     = {749--760},
   year      = {2024},
   organization = {Springer}
 }
